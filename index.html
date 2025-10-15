@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashley's 21st Birthday!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--Background Music--> 
+  <audio id="bg-music" loop>
+    <source src="assets/Miguel - Sure Thing (Lyrics).mp3" type="audio/mp3">
+  </audio>
+  <button id="mute-btn">🔊</button>
+  
+  <!--Welcome Section-->
+  <section class="section welcome">
+    <h1 class="fade in">Happy 21st Birthday, Ashley ✨</h1>
+    <p class="fade-in delay"> 
+        On the 14th of October we have the honour of celebrating the light you bring,
+        and I'm grateful to walk beside you through every chapter.
+    </p>
+  </section>
+
+    <!--Photo Gallery Section-->
+    <section class="section gallery">
+    <div class="photo fade-in">
+      <img src="assets/forehead1.jpeg" alt="Memory 1"/>
+      <p>Your beautiful forehead had to make an appearance lol 🌌</p>
+    </div>
+    <div class="photo fade-in">
+      <img src="assets/Pink.jpeg" alt="Memory 2"/>
+      <p>So did this picture, the pink is everything</p>
+    </div>
+    <div class="photo fade-in">
+      <img src="assets/fav_pic.jpeg" alt="Memory 3"/>
+      <p>So did our favorite mirror selfie...yet!</p>
+    </div>
+    <div class="photo fade-in">
+      <img src="assets/hand_holding1.jpeg" alt="Memory 4"/>
+      <p>Adventures that made us stronger 🌍</p>
+    </div>
+  </section>
+
+   <!-- Video Section -->
+  <section class="section videos">
+    <h2 class="fade-in">Little Moments in Motion 🎥</h2>
+    <video class="fade-in" controls>
+      <source src="assets/feeding_girrafes.mp4" type="video/mp4"/>
+    </video>
+    <video class="fade-in" controls>
+      <source src="assets/dnd.mp4" type="video/mp4"/>
+    </video>
+    <video class="fade-in" controls>
+      <source src="assets/duckface.mp4" type="video/mp4"/>
+    </video>
+  </section>
+
+   <!-- Finale -->
+  <section class="section finale">
+    <h2 class="fade-in">Here’s to you, Ashley 🥂</h2>
+    <p class="fade-in delay">May this year sparkle brighter than ever before.</p>
+    <canvas id="confetti"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
